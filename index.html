@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="assets/9-1-1_Logo.png" alt="Nine Juan One">
+        <h1>Nine Juan One</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>What is your Emergency?</h2>
+            <div>
+                <button class="emergency-fire">
+                    Fire
+                </button>
+                <button class="emergency-flood">
+                    Flood
+                </button>
+                <button class="emergency-crime">
+                    Crime
+                </button>
+                <button class="emergency-accident">
+                    Accident
+                </button>
+                <button class="emergency-medical">
+                    Medical
+                </button>
+                <button class="emergency-other">
+                    Other
+                </button>
+            </div>
+            <div class="field">
+                <label>Other</label>
+                <input type="text" id="other" placeholder="Other">
+            </div>
+        
+            <div class="field">
+                <label>Contact Number</label>
+                <input type="tel" id="phone" placeholder="09XX XXX XXXX">
+            </div>
+
+            <div class="field">
+                <label>Location</label>
+                <input type="text" id="location" placeholder="Street, barangay, or landmark.">
+            </div>
+
+            <div class="field">
+                <label>Description</label>
+                <input type="text" id="description" placeholder="Describe your emergency.">
+            </div>
+
+            <button class="submit" onclick="submitReport()">Submit Report</button>
+
+            <div class="success" id="success">
+                <strong>✅ Report submitted</strong>
+                Keep your phone available — a responder may contact you.<br>
+                Reference: <span id="ref"></span>
+            </div>
+        </div>
+        <div class="hotlines, card">
+            <h2>EMERGENCY HOTLINES</h2>
+            <div class="hotline-list">
+                <div class="hl"><div class="hl-num">911</div><div class="hl-name">National Emergency</div></div>
+                <div class="hl"><div class="hl-num">117</div><div class="hl-name">PNP Police</div></div>
+                <div class="hl"><div class="hl-num">143</div><div class="hl-name">Red Cross</div></div>
+             </div>
+         </div>
+    </main>
+
+    <footer>
+        Filing false emergency reports is punishable by law. <br> © 2026 Nine Juan One
+    </footer>
+</body>
+</html>
