@@ -8,34 +8,40 @@
 </head>
 <body>
     <header>
-        <img src="assets/9-1-1_Logo.png" alt="Nine Juan One">
-        <h1>Nine Juan One</h1>
+        <div class="header-left">
+            <img src="assets/9-1-1_Logo.png" alt="Nine Juan One">
+            <h1>Nine Juan One</h1>
+        </div>
+        <div class="header-right">
+            <a href="html/administrator.html">Admin Login</a>
+        </div>
     </header>
 
     <main>
-        <div class="card">
+        <div class="main-body, card">
             <h2>What is your Emergency?</h2>
-            <div>
-                <button class="emergency-fire">
+            <div class="type-grid">
+                <button class="emergency-btn">
                     Fire
                 </button>
-                <button class="emergency-flood">
+                <button class="emergency-btn">
                     Flood
                 </button>
-                <button class="emergency-crime">
+                <button class="emergency-btn">
                     Crime
                 </button>
-                <button class="emergency-accident">
+                <button class="emergency-btn">
                     Accident
                 </button>
-                <button class="emergency-medical">
+                <button class="emergency-btn">
                     Medical
                 </button>
-                <button class="emergency-other">
+                <button class="emergency-btn">
                     Other
                 </button>
             </div>
-            <div class="field">
+
+            <div class="field, other">
                 <label>Other</label>
                 <input type="text" id="other" placeholder="Other">
             </div>
@@ -55,7 +61,7 @@
                 <input type="text" id="description" placeholder="Describe your emergency.">
             </div>
 
-            <button class="submit" onclick="submitReport()">Submit Report</button>
+            <button class="submit">Submit Report</button>
 
             <div class="success" id="success">
                 <strong>✅ Report submitted</strong>
@@ -63,6 +69,7 @@
                 Reference: <span id="ref"></span>
             </div>
         </div>
+        
         <div class="hotlines, card">
             <h2>EMERGENCY HOTLINES</h2>
             <div class="hotline-list">
