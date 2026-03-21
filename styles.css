@@ -231,13 +231,6 @@ footer {
     outline: none; cursor: pointer;
 }
 
-.table-wrap {
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
-    overflow: hidden;
-}
-
 table {
     width: 100%;
     border-collapse: collapse;
